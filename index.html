@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="shortcut icon" href="imgs/logo_empresa.png" type="image/x-icon">
+</head>
+<body>
+    
+    <header>
+        <!-- logo empresa -->
+        <img src="imgs/logo_empresa.png" alt="" id="logo_empresa">
+
+        <!-- BArra de navegación-->
+
+        <nav id="inicio">
+            <a href="#carta" target="_self">Carta</a>
+            <a href="#plato_estrella" target="_self">Plato estrella</a>
+            <a href="#ubicacion" target="_self">Ubicación</a>
+            <a href="" target="_self">Quiénes somos</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="hero-banner">
+            <h1>Sabores de nuestra tierra,<br> Directo a tu mesa
+            </h1>
+            <a href="#carta">Ver carta</a>
+        </section>
+
+        <section id="carta">
+            <article>
+                <img src="imgs/empanadas.jpg" alt="">
+                <h2>Entrada</h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolorum iste non quo perferendis, officiis facere aliquid nam enim fuga. Quisquam error fugit illo eius ad, molestiae minima odio deleniti consequuntur?</p>
+            </article>
+            <article>
+                <img src="imgs/churrasco_de_pollo.jpg" alt="">
+                <h2>Plato principal</h2>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorem quam in quos enim sit assumenda error natus ex, non voluptates libero pariatur. Harum inventore sunt veniam ea, delectus vitae reiciendis.</p>
+            </article>
+            <article>
+                <img src="imgs/chorizos.jpg" alt="">
+                <h2>Parrilla</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum cumque cum veniam, fugiat cupiditate accusantium. Pariatur culpa obcaecati sapiente nobis dicta? Inventore eos, repudiandae similique nemo soluta saepe incidunt nostrum.</p>
+            </article>
+        </section>
+
+        <section id="plato_estrella">
+            <article>
+                <img src="imgs/plato_estrella.jpg" alt="">
+            </article>
+            <article>
+                <h2>Plato estrella</h2>
+                <h3>Mix de carnes</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto veritatis facere fugit, commodi exercitationem accusantium debitis beatae consequatur? Placeat cum quos molestiae non et reiciendis perspiciatis quis vitae sed earum.</p>
+            </article>
+        </section>
+
+        <section id="ubicacion">
+            <h2>Encontranos</h2>
+
+            <label for="zonas">Ciudades
+                <select name="zonas" id="zonas">
+                    <option value="lujan">Luján</option>
+                    <option value="mar_del_plata">Mar del Plata</option>
+                    <option value="cordoba">Córdoba</option>
+                </select>
+            </label>
+
+            <article>
+                <iframe id="map-frame"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.491906433849!2d-59.11737382377143!3d-34.56641785553025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bc7d8d44f2fb13%3A0x1ad5f331e05babeb!2sPlaza%20Col%C3%B3n!5e0!3m2!1ses-419!2sar!4v1754927453000!5m2!1ses-419!2sar"
+                    width="400" height="300" style="border:0;" allowfullscreen=""
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+               <address>
+                    <p><img src="imgs/whapp.svg" alt=""> +54 2323 123456</p>
+                    <p><img src="imgs/phone-flip-svgrepo-com.svg" alt=""> +54 011 12345678</p>
+                    <p><img src="imgs/email-svgrepo-com.svg" alt=""> contacto@email.com.ar</p>
+                    <p><img src="imgs/maps-svgrepo-com.svg" alt=""> San Martín 550, B6700 Luján, Provincia de Buenos Aires</p>
+                </address>
+
+            </article>
+
+            
+                <script>
+                const select = document.getElementById('zonas');
+                const iframe = document.getElementById('map-frame');
+
+                // URLs de cada ciudad
+                const mapas = {
+                    lujan: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.491906433849!2d-59.11737382377143!3d-34.56641785553025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bc7d8d44f2fb13%3A0x1ad5f331e05babeb!2sPlaza%20Col%C3%B3n!5e0!3m2!1ses-419!2sar!4v1754927453000!5m2!1ses-419!2sar",
+                    mar_del_plata: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3143.7785547749145!2d-57.54348239999999!3d-38.0056254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9584dc19ce481755%3A0x79ab889dc012fe0a!2sPlaza%20Col%C3%B3n!5e0!3m2!1ses-419!2sar!4v1754926989585!5m2!1ses-419!2sar",
+                    cordoba: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3405.174502892124!2d-64.1957887!3d-31.409317899999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9432993038308dbd%3A0x6b19099e5c73a073!2sPlaza%20Col%C3%B3n!5e0!3m2!1ses-419!2sar!4v1754927172419!5m2!1ses-419!2sar"
+                };
+
+
+                select.addEventListener('change', function() {
+                    iframe.src = mapas[this.value];
+                });
+                </script>
+
+        </section>
+
+
+
+    </main>
+
+    <footer>
+        <section id="logo">
+            <img src="imgs/logo_empresa.png" alt="">
+        </section>
+        
+        <section id="redes">
+            <a href=""><img src="imgs/insta.svg" alt=""></a>
+            <a href=""><img src="imgs/tiktok.svg" alt=""></a>
+            <a href=""><img src="imgs/whapp.svg" alt=""></a>
+            <a href=""><img src="imgs/x.svg" alt=""></a>
+        </section>
+        
+        <section id="navegacion">
+            <a href="#inicio">Inicio</a>
+            <a href="#plato_estrella">Plato estrella</a>
+            <a href="#carta">Carta</a>
+            <a href="#ubicacion">Ubicación</a>
+            <a href="">Sucursales</a>
+        </section>
+
+        <section id="creadora">
+            <p>Página hecha por Priscila Redondo</p>
+        </section>
+
+
+
+        <!--<a href="tel:2323623149">+52 2323 62-3149</a>
+        <a href="mailto:"></a>
+        <a href="https://maps.app.goo.gl/iSptKPMxMDpxBxQ58" target="_blank">
+            <address>Evaristo Carriego 1133</address> Esto sirve a la hora de hacer búsquedas en Google, pero tiene más usos específicos que tengo que buscar para utilizarlo
+        </a>-->
+    </footer>
+
+</body>
+</html>
+

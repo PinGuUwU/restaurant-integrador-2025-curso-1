@@ -1,0 +1,274 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+/* reseteo */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: "Montserrat", sans-serif;
+    width: 1200px;
+    background-color: #363732;
+    margin: auto;
+}
+
+header{
+    height: 96px;
+    background-color: #2B2C25;
+    font-family: "Playfair Display", serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+    header img{ 
+        /* Esta es la mejor forma, es buena práctica, en vez de ponerle un id, ya que solo es 1 item, no sé cuál será buene práctica en general ah */
+            margin-left: 16px;
+            width: 64px;
+    }
+
+    header nav a{
+        color: #F9FBB2;
+        margin: 16px;
+        text-decoration: none;
+        font-size: 24px;
+    }
+
+/* 
+Main 
+*/
+
+section {
+    margin: 56px 0;
+}
+
+
+/* Hero banner */
+#hero-banner{
+    background-image: url(../imgs/hero-banner.jpg);
+    height: 516px;
+    font-family: "Playfair Display", serif;
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+    -webkit-border-radius: 30px;
+    -moz-border-radius: 30px;
+    -ms-border-radius: 30px;
+    -o-border-radius: 30px;
+}
+
+    #hero-banner h1{
+        color: #F9FBB2;
+        margin-left: 72px;
+        font-size: 40px;
+        font-weight: 400;
+
+        background-color: hsl(329, 60%, 10%, 60%);
+        padding: 12px 16px;
+        /* text-shadow: 0px 0px 1px rgb(0, 0, 0); */
+    }
+
+    #hero-banner a {
+        background-color: #de7921d4;
+        margin-left: 380px;
+        font-size: 36px;
+        text-decoration: none;
+        color: #F9FBB2;
+        padding: 15px;
+        border-radius: 20px;
+        -webkit-border-radius: 20px;
+        -moz-border-radius: 20px;
+        -ms-border-radius: 20px;
+        -o-border-radius: 20px;
+    }
+
+/* Carta */
+
+#carta{
+    display: flex;
+    margin: 56px 0;
+    justify-content: space-between;
+    margin: 0 24px;
+    color: #F9FBB2;
+}
+
+    #carta article{
+        background-color: #6d351dd4;
+        min-width: 358px;
+        margin: 13px;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-radius: 30px;
+        -webkit-border-radius: 30px;
+        -moz-border-radius: 30px;
+        -ms-border-radius: 30px;
+        -o-border-radius: 30px;
+}
+    
+    #carta article img{
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+    }
+
+
+
+article h2{
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    font-size: 36px;
+    padding: 10px;
+}  
+
+article p {
+    font-size: 20px;
+    padding: 18px;
+    font-weight: lighter;
+    font-family: "Open Sans", sans-serif;
+    text-align: center;
+}
+
+/* PLATO ESTRELLA */
+
+#plato_estrella {
+    padding-top: 3px;
+    display: flex;
+    justify-content: space-between;
+    color: #1E1F1C;
+    background-color: #808F85;
+    text-align: center;
+    align-items: center;
+    border-radius: 30px;
+    -webkit-border-radius: 30px;
+    -moz-border-radius: 30px;
+    -ms-border-radius: 30px;
+    -o-border-radius: 30px;
+}
+
+    #plato_estrella img{
+        margin-left: 32px;
+        height: 500px;
+    }
+    
+    #plato_estrella h2,h3{
+        margin: 16px 52px;
+        font-size: 47px;
+        font-family: "Playfair Display", serif;
+        font-weight: bolder;
+    }
+
+    #plato_estrella h3{
+        font-size: 39px;
+        font-weight: bolder;
+        font-family: "Playfair Display", serif;
+    }
+
+    #plato_estrella p{
+        font-size: 24px;
+        font-family: open;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 500;
+    }
+
+/* Ubicación */
+
+#ubicacion {
+    justify-content: space-between;
+    background-color: #6d351dd4;
+    color: #F1E4D3;
+    padding: 16px;
+    border-radius: 30px;
+    -webkit-border-radius: 30px;
+    -moz-border-radius: 30px;
+    -ms-border-radius: 30px;
+    -o-border-radius: 30px;
+}
+
+    #ubicacion h2 {
+        margin-bottom: 16px;
+        text-align: center;
+        font-family: "Playfair Display", serif;
+        font-size: 56px;
+    }
+
+    #ubicacion article{
+        display: flex;
+    }
+    
+    #ubicacion address{
+        text-align: center;
+        margin-left: 50px;
+        text-decoration: none;
+    }
+
+    #ubicacion p{
+        font-size: 28px;
+    }
+
+
+    #ubicacion address img{
+        height: 32px;
+        
+    }
+
+    #ubicacion label {
+        margin-left: 80px;
+    }
+
+    iframe{
+        border-radius: 30px;
+        -webkit-border-radius: 30px;
+        -moz-border-radius: 30px;
+        -ms-border-radius: 30px;
+        -o-border-radius: 30px;
+}
+
+
+/* FOOTER */
+
+footer{
+    background-color: #2B2C25;
+    color: #F9FBB2;
+    text-align: center;
+    font-family: "Playfair Display", serif;
+}
+
+    footer img{
+        width: 32px;
+        
+    }
+    
+    footer section{
+        height: 32px;
+    }
+    
+    #logo img{
+        width: 64px;
+    }
+
+    #redes img{
+        filter: invert(91%) sepia(20%) saturate(400%) hue-rotate(22deg) brightness(102%) contrast(95%);
+        -webkit-filter: invert(91%) sepia(20%) saturate(400%) hue-rotate(22deg) brightness(102%) contrast(95%);
+    }
+
+    #navegacion a{
+        text-decoration: none;
+        color: #F9FBB2;
+        font-size: 23px;
+        font-weight: lighter;
+        margin: 0 16px;
+    }
+
+    #navegacion a:hover {
+        text-decoration: underline;
+    }
+    
+    #creadora p{
+        margin-bottom: 32px;
+        font-size: 16px;
+    }
+    
